@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-25T19:41:54.444Z",
+ "generatedAt": "2026-12-06T18:26:02.994Z",
  "latestShow": "2026-10-12",
  "sources": [
   "phish.net",
@@ -6570,23 +6570,6 @@
     "seconds": 495,
     "date": "1994-04-10",
     "venue": "Alumni Arena, SUNY Buffalo, Buffalo, NY"
-   }
-  },
-  {
-   "id": 135,
-   "name": "I Want To Be a Cowboy's Sweetheart",
-   "slug": "i-want-to-be-a-cowboys-sweetheart",
-   "artist": "Patsy Montana",
-   "original": false,
-   "album": null,
-   "debut": "1996-12-06",
-   "lastPlayed": "1996-12-06",
-   "gap": 1035,
-   "timesPlayed": 1,
-   "longest": {
-    "seconds": 130,
-    "date": "1996-12-06",
-    "venue": "The Aladdin Theatre, Las Vegas, NV"
    }
   },
   {
